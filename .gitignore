@@ -1,0 +1,12 @@
+life-os-data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token-bootstrap*
+*-cache.json
+*.bak.json
+config.json
+daily-life-strategy.txt
+.DS_Store
